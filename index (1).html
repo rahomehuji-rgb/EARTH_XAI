@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>EARTH X AI – Your Digital Future Starts Here</title>
+<meta name="claude:search" content="Homepage for EARTH X AI, an AI platform for teens and young creators. Shows AI tools, website building services, a portfolio and Instagram contact, with an English and Hindi switcher. Glowing green forest look with tree branches, earthy sticker-style cards and a scrolling ticker.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#060d08;--ink:#eefbe9;--muted:#9db89a;--blue:#1fdc6a;--violet:#a0703c;--pink:#e8a04a;--lime:#7dff4f;--cyan:#3ff2b5;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Space Grotesk","Noto Sans Devanagari",system-ui,sans-serif;line-height:1.5;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:20;background:var(--bg)}
+.blob{position:fixed;border-radius:50%;filter:blur(90px);opacity:.45;z-index:-1}
+.b1{width:320px;height:320px;background:var(--violet);top:-80px;right:-80px}
+.b2{width:300px;height:300px;background:var(--blue);top:380px;left:-120px}
+.b3{width:240px;height:240px;background:var(--pink);bottom:10%;right:-90px;opacity:.3}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:19;display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:rgba(6,13,8,.8);backdrop-filter:blur(12px)}
+.logo{font-weight:700;font-size:1.25rem;letter-spacing:.02em}
+.logo b{color:var(--lime)}
+nav{display:none;gap:22px}
+nav a{color:var(--muted);text-decoration:none;font-weight:500}
+nav a:hover{color:var(--lime)}
+@media(min-width:760px){nav{display:flex}}
+.lang{display:flex;gap:4px;background:#10241a;border-radius:99px;padding:3px}
+.lang button{border:0;background:none;color:var(--muted);padding:6px 13px;border-radius:99px;font:inherit;font-size:.85rem;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--lime);color:#04140a;font-weight:700}
+main{max-width:1000px;margin:0 auto;padding:0 16px}
+.hero{padding:48px 0 30px}
+.pill{display:inline-block;background:#10241a;border:1px solid #24452d;border-radius:99px;padding:6px 14px;font-size:.85rem;color:var(--cyan);margin-bottom:18px}
+h1{font-size:clamp(2.7rem,11vw,5.6rem);line-height:.98;margin:0 0 18px;letter-spacing:-.03em;font-weight:700}
+h1 span{background:linear-gradient(90deg,var(--lime),var(--cyan),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);font-size:1.15rem;max-width:30em;margin:0 0 26px}
+.btn{display:inline-block;padding:14px 24px;border-radius:14px;font:inherit;font-weight:700;text-decoration:none;color:#04140a;background:var(--lime);border:2px solid var(--lime);box-shadow:5px 5px 0 var(--pink);cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn:active{transform:translate(4px,4px);box-shadow:1px 1px 0 var(--pink)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:#3b5a3a;box-shadow:5px 5px 0 #3b5a3a;margin-left:6px}
+.btns{display:flex;flex-wrap:wrap;gap:14px}
+.chat{margin-top:34px;max-width:420px;background:#0c1a10;border:2px solid #24452d;border-radius:22px;padding:16px;transform:rotate(-1.5deg);box-shadow:8px 8px 0 var(--violet)}
+.bub{padding:10px 14px;border-radius:16px;margin:0 0 10px;font-size:.95rem;max-width:88%}
+.me{color:#04140a;background:var(--blue);margin-left:auto;border-bottom-right-radius:4px}
+.ai{background:#16301f;border-bottom-left-radius:4px}
+.cap{font-size:.75rem;color:var(--muted);margin:4px 0 0;text-align:center}
+.ticker{overflow:hidden;background:var(--lime);color:#04140a;font-weight:700;margin:34px -16px;padding:12px 0;transform:rotate(-1deg);white-space:nowrap}
+.ticker div{display:inline-block;animation:slide 22s linear infinite}
+@keyframes slide{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ticker div{animation:none}}
+section{padding:34px 0}
+h2{font-size:clamp(1.9rem,6vw,2.8rem);line-height:1.05;margin:0 0 8px;letter-spacing:-.02em}
+.sub{color:var(--muted);margin:0 0 24px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{border:2px solid var(--c,#3b5a3a);border-radius:20px;padding:20px;background:#0c1a10;box-shadow:6px 6px 0 var(--c,#3b5a3a);transition:transform .2s}
+.card:hover{transform:translate(-3px,-3px) rotate(-.6deg)}
+.card .ic{font-size:2rem;display:block;margin-bottom:8px}
+.card h3{margin:0 0 6px;font-size:1.2rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;margin-top:12px;font-size:.78rem;padding:3px 11px;border-radius:99px;background:var(--c,#3b5a3a);color:#04140a;font-weight:700}
+.stage{background:#0c1a10;border:2px dashed #3b5a3a;border-radius:20px;padding:20px}
+.stage p{margin:6px 0;color:var(--muted)}
+#note{margin-top:14px;color:var(--muted);font-size:.9rem}
+footer{padding:36px 16px 50px;text-align:center;color:var(--muted);font-size:.85rem}
+.hero{position:relative}.hero>:not(.branch){position:relative;z-index:1}.branch{position:absolute;right:-24px;top:0;width:230px;opacity:.55;filter:drop-shadow(0 0 10px #7dff4f);pointer-events:none}.branch2{left:auto;right:auto;position:fixed;left:-60px;bottom:-30px;width:200px;transform:scaleX(-1) rotate(180deg);opacity:.25;z-index:-1}
+label{display:block;margin:0 0 12px;font-size:.9rem;color:var(--muted)}input,select,textarea{width:100%;margin-top:4px;padding:12px;border-radius:12px;border:2px solid #24452d;background:#060d08;color:var(--ink);font:inherit}input:focus,select:focus,textarea:focus{border-color:var(--lime);outline:none}form.stage{max-width:520px;margin-bottom:20px}#msg{margin-top:12px;color:var(--lime);font-size:.9rem}
+a.x{}.by{display:block;font-size:.65rem;font-weight:500;color:var(--muted);letter-spacing:.04em;margin:-2px 0 0 28px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+</style>
+</head>
+<body>
+<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+<svg class="branch branch2" viewBox="0 0 220 260" aria-hidden="true"><g fill="none" stroke="#a0703c" stroke-width="5" stroke-linecap="round"><path d="M220 0C170 40 150 90 120 140S60 220 10 250"/><path d="M165 45C140 50 115 45 95 30"/><path d="M135 105C110 105 85 115 70 135"/><path d="M95 175C120 180 140 195 150 215"/><path d="M60 215C45 205 35 190 32 175"/></g><g fill="#7dff4f"><ellipse cx="90" cy="28" rx="17" ry="8" transform="rotate(-25 90 28)"/><ellipse cx="68" cy="138" rx="17" ry="8" transform="rotate(35 68 138)"/><ellipse cx="152" cy="218" rx="17" ry="8" transform="rotate(60 152 218)"/><ellipse cx="31" cy="172" rx="16" ry="7" transform="rotate(80 31 172)"/><ellipse cx="190" cy="25" rx="15" ry="7" transform="rotate(-60 190 25)"/><ellipse cx="14" cy="248" rx="15" ry="7" transform="rotate(30 14 248)"/></g></svg>
+
+<header>
+<div class="logo"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align:-4px;margin-right:6px;filter:drop-shadow(0 0 6px #7dff4f)"><path d="M4 20C4 9 10 4 20 4c0 10-5 16-16 16z" fill="#7dff4f"/><path d="M4 20L14 10" stroke="#060d08" stroke-width="1.5" fill="none"/></svg>EARTH<b>X</b>AI<span class="by">by Dev Sharma</span></div>
+<nav>
+<a href="#agents" data-en="AI Agents" data-hi="एआई एजेंट">AI Agents</a>
+<a href="#tools" data-en="AI Tools" data-hi="एआई टूल्स">AI Tools</a>
+<a href="#services" data-en="Services" data-hi="सेवाएँ">Services</a>
+<a href="#portfolio" data-en="Portfolio" data-hi="पोर्टफोलियो">Portfolio</a>
+<a href="#contact" data-en="Contact" data-hi="संपर्क">Contact</a>
+</nav>
+<div class="lang" role="group" aria-label="Language"><button id="en" aria-pressed="true">EN</button><button id="hi" aria-pressed="false">हिं</button></div>
+</header>
+<main>
+<div class="hero">
+<svg class="branch" viewBox="0 0 220 260" aria-hidden="true"><g fill="none" stroke="#a0703c" stroke-width="5" stroke-linecap="round"><path d="M220 0C170 40 150 90 120 140S60 220 10 250"/><path d="M165 45C140 50 115 45 95 30"/><path d="M135 105C110 105 85 115 70 135"/><path d="M95 175C120 180 140 195 150 215"/><path d="M60 215C45 205 35 190 32 175"/></g><g fill="#7dff4f"><ellipse cx="90" cy="28" rx="17" ry="8" transform="rotate(-25 90 28)"/><ellipse cx="68" cy="138" rx="17" ry="8" transform="rotate(35 68 138)"/><ellipse cx="152" cy="218" rx="17" ry="8" transform="rotate(60 152 218)"/><ellipse cx="31" cy="172" rx="16" ry="7" transform="rotate(80 31 172)"/><ellipse cx="190" cy="25" rx="15" ry="7" transform="rotate(-60 190 25)"/><ellipse cx="14" cy="248" rx="15" ry="7" transform="rotate(30 14 248)"/></g></svg>
+<span class="pill" data-en="🌱 Grow your digital future" data-hi="🌱 अपना डिजिटल भविष्य उगाओ">🌱 Grow your digital future</span>
+<h1><span data-en="Your Digital Future" data-hi="आपका डिजिटल भविष्य">Your Digital Future</span> <br><em style="font-style:normal" data-en="Starts Here" data-hi="यहीं से शुरू">Starts Here</em></h1>
+<p data-en="One enterprise, one AI agent for everyone: students, creators and business owners. Build a site, use AI tools and join the community." data-hi="एक एंटरप्राइज़, सबके लिए एक एआई एजेंट: स्टूडेंट, क्रिएटर और बिज़नेस ओनर। वेबसाइट बनाओ, एआई टूल्स चलाओ और कम्युनिटी से जुड़ो।">One enterprise, one AI agent for everyone: students, creators and business owners. Build a site, use AI tools and join the community.</p>
+<div class="btns"><a class="btn" href="#contact" data-en="Get my website" data-hi="मेरी वेबसाइट बनवाओ">Get my website</a><a class="btn ghost" href="#tools" data-en="Peek at AI tools" data-hi="एआई टूल्स देखो">Peek at AI tools</a></div>
+<div class="chat" aria-hidden="true">
+<p class="bub me" data-en="make me a website for my gaming channel" data-hi="मेरे गेमिंग चैनल की वेबसाइट बना दो">make me a website for my gaming channel</p>
+<p class="bub ai" data-en="On it! Neon theme, clips page and a join button. Want it?" data-hi="बिल्कुल! नियॉन थीम, क्लिप्स पेज और जॉइन बटन। चाहिए?">On it! Neon theme, clips page and a join button. Want it?</p>
+<p class="cap" data-en="Preview of what’s coming. Not live yet." data-hi="आने वाली चीज़ का प्रीव्यू। अभी लाइव नहीं।">Preview of what's coming. Not live yet.</p>
+</div>
+</div>
+<div class="ticker" aria-hidden="true"><div>AI CHAT 🌿 WEBSITES 🌿 CONTENT 🌿 IMAGES 🌿 MARKETING 🌿 COMMUNITY 🌿 AI CHAT 🌿 WEBSITES 🌿 CONTENT 🌿 IMAGES 🌿 MARKETING 🌿 COMMUNITY 🌿 </div></div>
+
+<section id="agents">
+<h2 data-en="An AI agent for everyone" data-hi="हर किसी के लिए एक एआई एजेंट">An AI agent for everyone</h2>
+<p class="sub" data-en="Pick the agent that fits you. All planned for the next stage." data-hi="अपने लिए सही एजेंट चुनो। सब अगले चरण में आ रहे हैं।">Pick the agent that fits you. All planned for the next stage.</p>
+<div class="grid">
+<div class="card" style="--c:var(--lime)"><span class="ic">🎓</span><h3 data-en="Student agent" data-hi="स्टूडेंट एजेंट">Student agent</h3><p data-en="Homework help, study plans and quick explanations." data-hi="होमवर्क मदद, स्टडी प्लान और आसान समझ।">Homework help, study plans and quick explanations.</p><span class="tag" data-en="Coming soon" data-hi="जल्द आ रहा है">Coming soon</span></div>
+<div class="card" style="--c:var(--cyan)"><span class="ic">🎬</span><h3 data-en="Creator agent" data-hi="क्रिएटर एजेंट">Creator agent</h3><p data-en="Ideas, captions, scripts and images for your content." data-hi="आपके कंटेंट के लिए आइडिया, कैप्शन, स्क्रिप्ट और इमेज।">Ideas, captions, scripts and images for your content.</p><span class="tag" data-en="Coming soon" data-hi="जल्द आ रहा है">Coming soon</span></div>
+<div class="card" style="--c:var(--pink)"><span class="ic">🏪</span><h3 data-en="Business agent" data-hi="बिज़नेस एजेंट">Business agent</h3><p data-en="Customer replies, marketing and website planning." data-hi="ग्राहक जवाब, मार्केटिंग और वेबसाइट प्लानिंग।">Customer replies, marketing and website planning.</p><span class="tag" data-en="Coming soon" data-hi="जल्द आ रहा है">Coming soon</span></div>
+<div class="card" style="--c:var(--violet)"><span class="ic">🌿</span><h3 data-en="Everyday agent" data-hi="एवरीडे एजेंट">Everyday agent</h3><p data-en="Ask anything, in English or Hindi." data-hi="कुछ भी पूछो, अंग्रेज़ी या हिंदी में।">Ask anything, in English or Hindi.</p><span class="tag" data-en="Coming soon" data-hi="जल्द आ रहा है">Coming soon</span></div>
+</div>
+</section>
+
+<section id="services">
+<h2 data-en="What we build" data-hi="हम क्या बनाते हैं">What we build</h2>
+<p class="sub" data-en="Request any of these today." data-hi="इनमें से कुछ भी आज ही माँगो।">Request any of these today.</p>
+<div class="grid">
+<div class="card" style="--c:var(--blue)"><span class="ic">🌐</span><h3 data-en="Websites" data-hi="वेबसाइट">Websites</h3><p data-en="Tell us your idea and we turn it into a live site." data-hi="अपना आइडिया बताओ, हम उसे लाइव साइट बना देंगे।">Tell us your idea and we turn it into a live site.</p></div>
+<div class="card" style="--c:var(--violet)"><span class="ic">🚀</span><h3 data-en="Business sites" data-hi="बिज़नेस साइट">Business sites</h3><p data-en="Custom pages, forms and content for your brand." data-hi="आपके ब्रांड के लिए खास पेज, फ़ॉर्म और कंटेंट।">Custom pages, forms and content for your brand.</p></div>
+<div class="card" style="--c:var(--pink)"><span class="ic">📣</span><h3 data-en="Digital marketing" data-hi="डिजिटल मार्केटिंग">Digital marketing</h3><p data-en="Posts, captions and campaigns that get noticed." data-hi="पोस्ट, कैप्शन और कैंपेन जो नज़र में आएँ।">Posts, captions and campaigns that get noticed.</p></div>
+</div>
+</section>
+
+<section id="tools">
+<h2 data-en="AI tools" data-hi="एआई टूल्स">AI tools</h2>
+<p class="sub" data-en="Dropping in the next stage." data-hi="अगले चरण में आ रहे हैं।">Dropping in the next stage.</p>
+<div class="grid">
+<div class="card" style="--c:var(--cyan)"><span class="ic">💬</span><h3 data-en="AI Chat Assistant" data-hi="एआई चैट असिस्टेंट">AI Chat Assistant</h3><p data-en="Ask anything, get answers fast." data-hi="कुछ भी पूछो, जल्दी जवाब पाओ।">Ask anything, get answers fast.</p><span class="tag" data-en="Coming soon" data-hi="जल्द आ रहा है">Coming soon</span></div>
+<div class="card" style="--c:var(--lime)"><span class="ic">⚡</span><h3 data-en="AI Website Generator" data-hi="एआई वेबसाइट जनरेटर">AI Website Generator</h3><p data-en="Plan and generate a site with AI." data-hi="एआई से साइट प्लान और जनरेट करो।">Plan and generate a site with AI.</p><span class="tag" data-en="Coming soon" data-hi="जल्द आ रहा है">Coming soon</span></div>
+<div class="card" style="--c:var(--pink)"><span class="ic">✍️</span><h3 data-en="AI Content Writer" data-hi="एआई कंटेंट राइटर">AI Content Writer</h3><p data-en="Captions, descriptions and articles." data-hi="कैप्शन, विवरण और लेख।">Captions, descriptions and articles.</p><span class="tag" data-en="Coming soon" data-hi="जल्द आ रहा है">Coming soon</span></div>
+<div class="card" style="--c:var(--violet)"><span class="ic">🎨</span><h3 data-en="AI Image Assistant" data-hi="एआई इमेज असिस्टेंट">AI Image Assistant</h3><p data-en="Turn words into images." data-hi="शब्दों को इमेज में बदलो।">Turn words into images.</p><span class="tag" data-en="Coming soon" data-hi="जल्द आ रहा है">Coming soon</span></div>
+<div class="card" style="--c:var(--blue)"><span class="ic">📈</span><h3 data-en="AI Marketing Assistant" data-hi="एआई मार्केटिंग असिस्टेंट">AI Marketing Assistant</h3><p data-en="Content and campaign ideas on tap." data-hi="कंटेंट और कैंपेन आइडिया एक टैप में।">Content and campaign ideas on tap.</p><span class="tag" data-en="Coming soon" data-hi="जल्द आ रहा है">Coming soon</span></div>
+</div>
+</section>
+
+<section id="portfolio">
+<h2 data-en="Our work" data-hi="हमारा काम">Our work</h2>
+<div class="stage"><p data-en="Finished projects will show up here. Add your first one to get started." data-hi="पूरे हुए प्रोजेक्ट यहाँ दिखेंगे। शुरुआत के लिए पहला प्रोजेक्ट जोड़ो।">Finished projects will show up here. Add your first one to get started.</p></div>
+</section>
+
+<section>
+<h2 data-en="The plan" data-hi="प्लान">The plan</h2>
+<div class="stage">
+<p data-en="Stage 1: Home, Services, Portfolio and Contact (you’re here)." data-hi="चरण 1: होम, सेवाएँ, पोर्टफोलियो और संपर्क (आप यहाँ हो)।">Stage 1: Home, Services, Portfolio and Contact (you're here).</p>
+<p data-en="Stage 2: AI tools, accounts, payments and community." data-hi="चरण 2: एआई टूल्स, अकाउंट, पेमेंट और कम्युनिटी।">Stage 2: AI tools, accounts, payments and community.</p>
+</div>
+</section>
+
+<section id="community">
+<h2 data-en="Join the crew" data-hi="क्रू से जुड़ो">Join the crew</h2>
+<div class="stage"><p data-en="Profiles, discussions and announcements for our members. Opens in Stage 2." data-hi="हमारे मेंबर्स के लिए प्रोफ़ाइल, चर्चा और घोषणाएँ। चरण 2 में खुलेगा।">Profiles, discussions and announcements for our members. Opens in Stage 2.</p></div>
+</section>
+
+<section id="contact">
+<h2 data-en="Let’s talk" data-hi="बात करते हैं">Let's talk</h2>
+<p class="sub" data-en="DM us on Instagram about your website or idea." data-hi="अपनी वेबसाइट या आइडिया के बारे में Instagram पर DM करो।">DM us on Instagram about your website or idea.</p>
+<form id="req" class="stage">
+<h3 style="margin:0 0 14px" data-en="Request a website" data-hi="वेबसाइट रिक्वेस्ट करो">Request a website</h3>
+<label><span data-en="Your name" data-hi="आपका नाम">Your name</span><input name="name" required maxlength="80"></label>
+<label><span data-en="Instagram or phone" data-hi="Instagram या फ़ोन">Instagram or phone</span><input name="contact" required maxlength="80"></label>
+<label><span data-en="Website type" data-hi="वेबसाइट का प्रकार">Website type</span><select name="type"><option value="Business website" data-en="Business website" data-hi="बिज़नेस वेबसाइट">Business website</option><option value="Landing page" data-en="Landing page" data-hi="लैंडिंग पेज">Landing page</option><option value="Portfolio website" data-en="Portfolio website" data-hi="पोर्टफोलियो वेबसाइट">Portfolio website</option><option value="Something else" data-en="Something else" data-hi="कुछ और">Something else</option></select></label>
+<label><span data-en="Tell us about your idea" data-hi="अपने आइडिया के बारे में बताओ">Tell us about your idea</span><textarea name="about" rows="3" required maxlength="600"></textarea></label>
+<button class="btn" type="submit" data-en="Send request" data-hi="रिक्वेस्ट भेजो">Send request</button>
+<div id="msg"></div>
+</form>
+<a class="btn" href="https://www.instagram.com/earth_x_ai_official/" target="_blank" rel="noopener" data-en="Message us on Instagram" data-hi="Instagram पर मैसेज करो">Message us on Instagram</a>
+<div id="note">@EARTH_X_AI_OFFICIAL</div>
+</section>
+</main>
+<footer>© 2026 EARTH X AI by Dev Sharma · <span data-en="Privacy policy and terms coming before launch." data-hi="लॉन्च से पहले प्राइवेसी पॉलिसी और शर्तें जोड़ी जाएँगी।">Privacy policy and terms coming before launch.</span></footer>
+<script>
+var lang="en";
+try{if(localStorage.getItem("lang")==="hi")lang="hi"}catch(e){}
+function apply(){
+document.documentElement.lang=lang;
+document.querySelectorAll("[data-en]").forEach(function(el){el.textContent=el.getAttribute("data-"+lang)});
+document.getElementById("en").setAttribute("aria-pressed",lang==="en");
+document.getElementById("hi").setAttribute("aria-pressed",lang==="hi");
+}
+["en","hi"].forEach(function(l){document.getElementById(l).onclick=function(){lang=l;try{localStorage.setItem("lang",l)}catch(e){}apply()}});
+document.getElementById("req").onsubmit=function(e){
+e.preventDefault();
+var f=e.target,v=function(k){return f.elements[k].value.trim()};
+var subj="Website request from "+v("name");
+var body="Name: "+v("name")+"\nContact: "+v("contact")+"\nType: "+v("type")+"\n\nIdea:\n"+v("about");
+var to="rahomehuji@gmail.com";
+var m=document.getElementById("msg");
+m.textContent="";
+var p=document.createElement("div");
+p.textContent=lang==="en"?"Almost done. Tap one to send your request:":"लगभग हो गया। रिक्वेस्ट भेजने के लिए एक पर टैप करो:";
+m.appendChild(p);
+[["Gmail","https://mail.google.com/mail/?view=cm&fs=1&to="+to+"&su="+encodeURIComponent(subj)+"&body="+encodeURIComponent(body)],[lang==="en"?"Email app":"ईमेल ऐप","mailto:"+to+"?subject="+encodeURIComponent(subj)+"&body="+encodeURIComponent(body)]].forEach(function(x){
+var a=document.createElement("a");a.textContent=x[0];a.href=x[1];a.target="_blank";a.rel="noopener";a.className="btn ghost";a.style.margin="10px 8px 0 0";m.appendChild(a)});
+};
+apply();
+</script>
+</body>
+</html>
